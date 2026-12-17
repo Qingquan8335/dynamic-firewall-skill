@@ -76,3 +76,18 @@
 - 不记录密码、Token、密钥、私钥及其片段。
 - 恶意载荷只记录哈希、类型与长度，不存全文。
 - 用户个人信息仅在调查必需时记录，且做掩码。
+
+## v1.2 本地司法记录补充
+
+本地 `verdict-events.jsonl` 追加事件可包含：
+
+- `event`: `local_verdict_recorded` / `policy_entries_removed`
+- `case_key`
+- `identifier`（不应包含凭证或敏感值）
+- `verdict`
+- `policy_sync`: 固定为 `local_only`
+- `court_sync`: 输出状态 `not_performed`，除非 Muse 侧另有真实接口回执
+
+案件账本 `cases.jsonl` 的 `status` 初始为 `pending_sync`。本地脚本不负责将其更新为法院受理或宿主执行成功。法院同步、宿主执行与复核结果必须由 Muse 集成层依据真实回执另行记录。
+
+`innocent` 不会自动加入白名单；`delete` 不代表有罪，不会自动加入黑名单。裁决历史应追加保留，不应通过删除名单条目抹除历史裁决。
