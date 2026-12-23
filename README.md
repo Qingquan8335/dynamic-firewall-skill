@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" alt="动态防火墙横幅：给 AI 助手装一道门，陌生链接、未知文件、提示词注入，先过安检再放行；绿·轻量放行，黄·隔离检查，红·锁定复核" width="100%">
+<img src="assets/banner-pixel.svg" alt="动态防火墙横幅：给 AI 助手装一道门，陌生链接、未知文件、提示词注入，先过安检再放行；绿·轻量放行，黄·隔离检查，红·锁定复核" width="100%">
 
 <div align="center">
 
@@ -327,7 +327,7 @@ cp -R dynamic-firewall-skill-main ~/workspace/custom-skills/dynamic-firewall
 - `references/test-cases.md`——回归与演练用例
 - `scripts/prosecutor.py`——本地名单/账本/裁决/扫描脚本（纯标准库）
 - `tests/test_prosecutor.py`——23 项自动化回归测试
-- `assets/banner.svg` / `assets/levels.svg`——README 横幅与三级处置机制图
+- `assets/banner-pixel.svg` / `assets/levels.svg`——README 横幅与三级处置机制图
 - `CHANGELOG.md`——版本变更记录
 - `LICENSE`——MIT 许可证
 
